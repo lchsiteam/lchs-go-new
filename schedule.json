@@ -1,5 +1,5 @@
 {
-  "version": 45,
+  "version": 46,
   "defaults": {
     "0": "NONE",
     "1": "REGULAR",
@@ -41,7 +41,9 @@
 
       "11/10/2026": "BLOCK_ODD",
       "11/11/2026": "NONE",
-      "11/12/2026": "BLOCK_EVEN"
+      "11/12/2026": "BLOCK_EVEN",
+      
+      "10/09/2026": "ASSEMBLY"
     },
     "GRADE_7": {},
     "GRADE_8": {},
