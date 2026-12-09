@@ -1,5 +1,5 @@
 {
-  "version": 46,
+  "version": 47,
   "defaults": {
     "0": "NONE",
     "1": "REGULAR",
@@ -32,9 +32,9 @@
       "0": "NONE",
       "1": "REGULAR",
       "2": "REGULAR",
-      "3": "FINALS_34",
-      "4": "FINALS_16",
-      "5": "FINALS_25",
+      "3": "FINALS_3_4",
+      "4": "FINALS_1_6",
+      "5": "FINALS_2_5",
       "6": "NONE"
 
     }
@@ -187,17 +187,17 @@
         "PERIOD_5": ["11:40 AM", "12:18 PM"],
         "PERIOD_6": ["12:25 PM", "01:03 PM"]
       },
-      "FINALS_34": {
+      "FINALS_3_4": {
         "PERIOD_3": ["08:30 AM", "10:35 AM"],
         "BREAK": ["10:35 AM", "10:54 AM"],
         "PERIOD_4": ["11:00 AM", "01:03 AM"]
       },
-      "FINALS_16": {
+      "FINALS_1_6": {
         "PERIOD_1": ["08:30 AM", "10:35 AM"],
         "BREAK": ["10:35 AM", "10:54 AM"],
         "PERIOD_6": ["11:00 AM", "01:03 AM"]
       },
-      "FINALS_25": {
+      "FINALS_2_5": {
         "PERIOD_2": ["08:30 AM", "10:35 AM"],
         "BREAK": ["10:35 AM", "10:54 AM"],
         "PERIOD_5": ["11:00 AM", "01:03 AM"]
