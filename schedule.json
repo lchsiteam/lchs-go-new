@@ -1,5 +1,5 @@
 {
-  "version": 46,
+  "version": 47,
   "defaults": {
     "0": "NONE",
     "1": "REGULAR",
@@ -27,10 +27,24 @@
       "4": "CAASPP_NORMAL_EVEN",
       "5": "REGULAR",
       "6": "NONE"
+    },
+    "FINALS_WEEK": {
+      "0": "NONE",
+      "1": "REGULAR",
+      "2": "REGULAR",
+      "3": "FINALS_3_4",
+      "4": "FINALS_1_6",
+      "5": "FINALS_2_5",
+      "6": "NONE"
+
     }
   },
   "overrides": {
     "all": {
+      "12/09/2026": "REGULAR",
+      "12/10/2026": "REGULAR",
+
+
       "08/19/2026": "REGULAR",
       "08/20/2026": "REGULAR",
 
@@ -63,7 +77,8 @@
     },
     "customWeeks": {
       "BLOCK_SWITCH": ["11/10/2025", "02/12/2026"],
-      "CAASPP_WEEK": ["04/12/2026", "04/18/2026"]
+      "CAASPP_WEEK": ["04/12/2026", "04/18/2026"],
+      "FINALS_WEEK": ["12/13/2026", "12/19/2026"]
     }
   },
   "timeOffset": "00:00:00",
@@ -173,6 +188,21 @@
         "PERIOD_4": ["10:55 AM", "11:33 AM"],
         "PERIOD_5": ["11:40 AM", "12:18 PM"],
         "PERIOD_6": ["12:25 PM", "01:03 PM"]
+      },
+      "FINALS_3_4": {
+        "PERIOD_3": ["08:30 AM", "10:35 AM"],
+        "BREAK": ["10:35 AM", "10:54 AM"],
+        "PERIOD_4": ["11:00 AM", "01:03 AM"]
+      },
+      "FINALS_1_6": {
+        "PERIOD_1": ["08:30 AM", "10:35 AM"],
+        "BREAK": ["10:35 AM", "10:54 AM"],
+        "PERIOD_6": ["11:00 AM", "01:03 AM"]
+      },
+      "FINALS_2_5": {
+        "PERIOD_2": ["08:30 AM", "10:35 AM"],
+        "BREAK": ["10:35 AM", "10:54 AM"],
+        "PERIOD_5": ["11:00 AM", "01:03 AM"]
       },
       "CAASPP_NORMAL_EVEN": {
         "PERIOD_0": ["07:28 AM", "08:24 AM"],

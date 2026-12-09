@@ -1,5 +1,5 @@
 {
-  "version": 31,
+  "version": 32,
   "ENGLISH": {
     "ENGLISH": "English",
     "SPANISH": "Español",
@@ -159,7 +159,7 @@
     "CAASPP_NORMAL_EVEN": "CAASPP Normal Even",
     "CAASPP_NORMAL_ODD": "CAASPP Normal Odd",
     "CAASPP_REVERSE_ODD": "CAASPP Reverse Odd",
-    "CAASPP_REVERSE_EVEN": "CAASPP Reverse Even"
+    "CAASPP_REVERSE_EVEN": "CAASPP Reverse Even",
   },
   "SPANISH": {
     "ENGLISH": "Inglés",
