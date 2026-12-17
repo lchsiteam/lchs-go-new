@@ -7,9 +7,13 @@ export let languageJSON = JSON.parse(localStorage.getItem("languageJSON"))
 export let eventsJSON = JSON.parse(localStorage.getItem("eventsJSON"))
 
 let reload = false
+// Always check with the server instead of trusting the browser's HTTP cache,
+// otherwise an updated file is not seen until the cached copy expires
+const noCache = { cache: "no-cache" }
+
 // Fetch the schedule.json for updates
 let fetchSchedule = true
-fetch("./schedule.json")
+fetch("./schedule.json", noCache)
   .then((response) => response.json())
   .then((serverScheduleJSON) => {
     if (
@@ -32,7 +36,7 @@ fetch("./schedule.json")
 
 // Fetch the language.json for update
 let fetchLang = true
-fetch("./languages.json")
+fetch("./languages.json", noCache)
   .then((response) => response.json())
   .then((serverLanguageJSON) => {
     if (
@@ -57,7 +61,7 @@ fetch("./languages.json")
 
 // Fetch the events.json for updates
 let fetchEvents = true
-fetch("./events.json")
+fetch("./events.json", noCache)
   .then((response) => response.json())
   .then((serverEventsJSON) => {
     if (eventsJSON == null || eventsJSON.version < serverEventsJSON.version) {
