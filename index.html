@@ -347,7 +347,7 @@
     console.log("Hello, please work.")
     localStorage.removeItem("isExtension")
     localStorage.removeItem("changelog")
-    if (JSON.parse(localStorage.settings).hasOwnProperty("numberOfClicks")) localStorage.removeItem("settings")
+    if ((JSON.parse(localStorage.getItem("settings")) || {}).hasOwnProperty("numberOfClicks")) localStorage.removeItem("settings")
 
     if ('serviceWorker' in navigator) {
       navigator.serviceWorker.register('/serviceWorker.js', { scope: '/' })

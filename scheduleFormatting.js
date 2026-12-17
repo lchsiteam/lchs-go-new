@@ -23,6 +23,12 @@ fetch("./schedule.json")
     fetchSchedule = false
     refresh()
   })
+  .catch((error) => {
+    // A broken or unreachable file must not block the other files from updating
+    console.error("Could not update schedule.json", error)
+    fetchSchedule = false
+    refresh()
+  })
 
 // Fetch the language.json for update
 let fetchLang = true
@@ -43,6 +49,11 @@ fetch("./languages.json")
     fetchLang = false
     refresh()
   })
+  .catch((error) => {
+    console.error("Could not update languages.json", error)
+    fetchLang = false
+    refresh()
+  })
 
 // Fetch the events.json for updates
 let fetchEvents = true
@@ -54,6 +65,11 @@ fetch("./events.json")
       eventsJSON = serverEventsJSON
       reload = true
     }
+    fetchEvents = false
+    refresh()
+  })
+  .catch((error) => {
+    console.error("Could not update events.json", error)
     fetchEvents = false
     refresh()
   })
